@@ -1,0 +1,62 @@
+健客 · 教学素材 v1
+
+rig
+https://github.com/robin38n/human-muscle-rig/releases/tag/v1.0.0
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+human-muscle-rig © 2026 Robin Neubauer, licensed under CC BY 4.0. Adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/).
+轻量 GLB 原件。网页重设灯光、材质、肌群高亮与相机，用同一模型和骨骼渲染衍生步骤图、示范视频和肌群图。
+
+squat 徒手深蹲 使用原蹲起动画。 https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/
+
+chin 反手引体向上 保留反手引体动画，新增单杠。 https://www.acefitness.org/resources/everyone/exercise-library/190/chin-ups/
+
+curl 哑铃弯举 自制弯举动作与哑铃。 https://www.acefitness.org/resources/everyone/exercise-library/322/standing-bicep-curl/
+
+bench 杠铃卧推 自制卧推动作、卧推凳与杠铃。 https://www.acefitness.org/resources/everyone/exercise-library/5/chest-press/
+
+plank 平板支撑 自制平板支撑进入、保持及结束动作。 https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/
+
+athlete.glb · 618656 B · map / rig, squat / rig, chin / rig, curl / rig, bench / rig, plank / rig
+
+map.webp · 12922 B · map / rig
+
+squat.mp4 · 171273 B · squat / rig
+
+squat0.webp · 11572 B · squat / rig
+
+squat1.webp · 11706 B · squat / rig
+
+squat2.webp · 11562 B · squat / rig
+
+chin.mp4 · 111472 B · chin / rig
+
+chin0.webp · 10124 B · chin / rig
+
+chin1.webp · 9248 B · chin / rig
+
+chin2.webp · 10252 B · chin / rig
+
+curl.mp4 · 108873 B · curl / rig
+
+curl0.webp · 12684 B · curl / rig
+
+curl1.webp · 11694 B · curl / rig
+
+curl2.webp · 12684 B · curl / rig
+
+bench.mp4 · 115147 B · bench / rig
+
+bench0.webp · 14738 B · bench / rig
+
+bench1.webp · 12508 B · bench / rig
+
+bench2.webp · 14738 B · bench / rig
+
+plank.mp4 · 91317 B · plank / rig
+
+plank0.webp · 11876 B · plank / rig
+
+plank1.webp · 11658 B · plank / rig
+
+plank2.webp · 11876 B · plank / rig
