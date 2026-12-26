@@ -1,11 +1,11 @@
-健客 · 教学素材 v4
+健客 · 教学素材 v5
 
 rig
 https://github.com/robin38n/human-muscle-rig/releases/tag/v1.0.0
 CC BY 4.0
 https://creativecommons.org/licenses/by/4.0/
 human-muscle-rig © 2026 Robin Neubauer, licensed under CC BY 4.0. Adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/).
-采用完整分层 GLB，恢复模型自带的结构明暗，重新设置灯光、肌群材质和相机。使用同一骨架渲染交互动作、视频与步骤图。
+采用完整分层 GLB，恢复模型自带的结构明暗，重新设置灯光、肌群材质和相机。使用同一骨架渲染交互动作、视频与步骤图。调整分段节奏、肩胛和躯干联动、步伐与呼吸，双程独立渲染。
 
 squat 徒手深蹲 使用原蹲起动画。 https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/
 
@@ -119,434 +119,434 @@ athlete.glb · 1551672 B · map / rig, squat / rig, chin / rig, curl / rig, benc
 
 map.webp · 18186 B · map / rig
 
-squat.mp4 · 277031 B · squat / rig
+squat.mp4 · 292640 B · squat / rig
 
 squat0.webp · 16374 B · squat / rig
 
 squat1.webp · 15840 B · squat / rig
 
-squat2.webp · 16368 B · squat / rig
+squat2.webp · 16374 B · squat / rig
 
-chin.mp4 · 193070 B · chin / rig
+chin.mp4 · 203700 B · chin / rig
 
 chin0.webp · 13210 B · chin / rig
 
 chin1.webp · 11510 B · chin / rig
 
-chin2.webp · 13178 B · chin / rig
+chin2.webp · 13210 B · chin / rig
 
-curl.mp4 · 163739 B · curl / rig
+curl.mp4 · 179406 B · curl / rig
 
-curl0.webp · 18548 B · curl / rig
+curl0.webp · 18516 B · curl / rig
 
-curl1.webp · 16826 B · curl / rig
+curl1.webp · 16714 B · curl / rig
 
-curl2.webp · 18548 B · curl / rig
+curl2.webp · 18516 B · curl / rig
 
-bench.mp4 · 159336 B · bench / rig
+bench.mp4 · 168642 B · bench / rig
 
-bench0.webp · 18966 B · bench / rig
+bench0.webp · 18948 B · bench / rig
 
-bench1.webp · 17184 B · bench / rig
+bench1.webp · 17338 B · bench / rig
 
-bench2.webp · 18966 B · bench / rig
+bench2.webp · 18948 B · bench / rig
 
-plank.mp4 · 135433 B · plank / rig
+plank.mp4 · 218203 B · plank / rig
 
-plank0.webp · 16770 B · plank / rig
+plank0.webp · 16596 B · plank / rig
 
-plank1.webp · 15788 B · plank / rig
+plank1.webp · 15920 B · plank / rig
 
-plank2.webp · 16770 B · plank / rig
+plank2.webp · 16596 B · plank / rig
 
-press.mp4 · 176787 B · press / rig
+press.mp4 · 203348 B · press / rig
 
-press0.webp · 22986 B · press / rig
+press0.webp · 23038 B · press / rig
 
-press1.webp · 22830 B · press / rig
+press1.webp · 22930 B · press / rig
 
-press2.webp · 22986 B · press / rig
+press2.webp · 23038 B · press / rig
 
-pulldown.mp4 · 144101 B · pulldown / rig
+pulldown.mp4 · 191148 B · pulldown / rig
 
-pulldown0.webp · 20324 B · pulldown / rig
+pulldown0.webp · 20354 B · pulldown / rig
 
-pulldown1.webp · 18622 B · pulldown / rig
+pulldown1.webp · 18606 B · pulldown / rig
 
-pulldown2.webp · 20324 B · pulldown / rig
+pulldown2.webp · 20354 B · pulldown / rig
 
-incline.mp4 · 169016 B · incline / rig
+incline.mp4 · 185724 B · incline / rig
 
-incline0.webp · 23668 B · incline / rig
+incline0.webp · 23804 B · incline / rig
 
-incline1.webp · 22382 B · incline / rig
+incline1.webp · 22354 B · incline / rig
 
-incline2.webp · 23668 B · incline / rig
+incline2.webp · 23804 B · incline / rig
 
-fly.mp4 · 173942 B · fly / rig
+fly.mp4 · 197566 B · fly / rig
 
-fly0.webp · 21856 B · fly / rig
+fly0.webp · 21934 B · fly / rig
 
-fly1.webp · 20264 B · fly / rig
+fly1.webp · 20400 B · fly / rig
 
-fly2.webp · 21856 B · fly / rig
+fly2.webp · 21934 B · fly / rig
 
-floor.mp4 · 155420 B · floor / rig
+floor.mp4 · 169275 B · floor / rig
 
-floor0.webp · 19284 B · floor / rig
+floor0.webp · 19260 B · floor / rig
 
-floor1.webp · 17436 B · floor / rig
+floor1.webp · 17560 B · floor / rig
 
-floor2.webp · 19284 B · floor / rig
+floor2.webp · 19260 B · floor / rig
 
-push.mp4 · 220716 B · push / rig
+push.mp4 · 231847 B · push / rig
 
 push0.webp · 16152 B · push / rig
 
-push1.webp · 15914 B · push / rig
+push1.webp · 15840 B · push / rig
 
-push2.webp · 16164 B · push / rig
+push2.webp · 16152 B · push / rig
 
-knees.mp4 · 225687 B · knees / rig
+knees.mp4 · 237401 B · knees / rig
 
-knees0.webp · 21012 B · knees / rig
+knees0.webp · 20998 B · knees / rig
 
-knees1.webp · 19718 B · knees / rig
+knees1.webp · 19756 B · knees / rig
 
-knees2.webp · 21012 B · knees / rig
+knees2.webp · 20998 B · knees / rig
 
-cable-row.mp4 · 134430 B · cable-row / rig
+cable-row.mp4 · 192187 B · cable-row / rig
 
-cable-row0.webp · 21998 B · cable-row / rig
+cable-row0.webp · 22194 B · cable-row / rig
 
-cable-row1.webp · 21970 B · cable-row / rig
+cable-row1.webp · 21892 B · cable-row / rig
 
-cable-row2.webp · 21998 B · cable-row / rig
+cable-row2.webp · 22194 B · cable-row / rig
 
-bar-row.mp4 · 157813 B · bar-row / rig
+bar-row.mp4 · 190061 B · bar-row / rig
 
-bar-row0.webp · 22144 B · bar-row / rig
+bar-row0.webp · 22114 B · bar-row / rig
 
-bar-row1.webp · 22936 B · bar-row / rig
+bar-row1.webp · 23162 B · bar-row / rig
 
-bar-row2.webp · 22144 B · bar-row / rig
+bar-row2.webp · 22114 B · bar-row / rig
 
-db-row.mp4 · 126421 B · db-row / rig
+db-row.mp4 · 162615 B · db-row / rig
 
-db-row0.webp · 20382 B · db-row / rig
+db-row0.webp · 20340 B · db-row / rig
 
-db-row1.webp · 20846 B · db-row / rig
+db-row1.webp · 21004 B · db-row / rig
 
-db-row2.webp · 20382 B · db-row / rig
+db-row2.webp · 20340 B · db-row / rig
 
-pull.mp4 · 193461 B · pull / rig
+pull.mp4 · 202469 B · pull / rig
 
-pull0.webp · 14246 B · pull / rig
+pull0.webp · 14296 B · pull / rig
 
-pull1.webp · 13166 B · pull / rig
+pull1.webp · 13064 B · pull / rig
 
-pull2.webp · 14246 B · pull / rig
+pull2.webp · 14296 B · pull / rig
 
-band-row.mp4 · 139608 B · band-row / rig
+band-row.mp4 · 169346 B · band-row / rig
 
-band-row0.webp · 21850 B · band-row / rig
+band-row0.webp · 22116 B · band-row / rig
 
-band-row1.webp · 20830 B · band-row / rig
+band-row1.webp · 20930 B · band-row / rig
 
-band-row2.webp · 21850 B · band-row / rig
+band-row2.webp · 22116 B · band-row / rig
 
-prone-y.mp4 · 102939 B · prone-y / rig
+prone-y.mp4 · 143412 B · prone-y / rig
 
-prone-y0.webp · 18460 B · prone-y / rig
+prone-y0.webp · 18380 B · prone-y / rig
 
-prone-y1.webp · 18346 B · prone-y / rig
+prone-y1.webp · 18220 B · prone-y / rig
 
-prone-y2.webp · 18460 B · prone-y / rig
+prone-y2.webp · 18380 B · prone-y / rig
 
-machine-ohp.mp4 · 167936 B · machine-ohp / rig
+machine-ohp.mp4 · 198082 B · machine-ohp / rig
 
-machine-ohp0.webp · 18680 B · machine-ohp / rig
+machine-ohp0.webp · 18800 B · machine-ohp / rig
 
-machine-ohp1.webp · 21626 B · machine-ohp / rig
+machine-ohp1.webp · 21654 B · machine-ohp / rig
 
-machine-ohp2.webp · 18680 B · machine-ohp / rig
+machine-ohp2.webp · 18800 B · machine-ohp / rig
 
-ohp.mp4 · 142163 B · ohp / rig
+ohp.mp4 · 168318 B · ohp / rig
 
-ohp0.webp · 16128 B · ohp / rig
+ohp0.webp · 16108 B · ohp / rig
 
-ohp1.webp · 17268 B · ohp / rig
+ohp1.webp · 17030 B · ohp / rig
 
-ohp2.webp · 16128 B · ohp / rig
+ohp2.webp · 16108 B · ohp / rig
 
-thrust.mp4 · 268818 B · thrust / rig
+thrust.mp4 · 274011 B · thrust / rig
 
-thrust0.webp · 18606 B · thrust / rig
+thrust0.webp · 18594 B · thrust / rig
 
-thrust1.webp · 19044 B · thrust / rig
+thrust1.webp · 19020 B · thrust / rig
 
-thrust2.webp · 18606 B · thrust / rig
+thrust2.webp · 18594 B · thrust / rig
 
-bridge.mp4 · 281884 B · bridge / rig
+bridge.mp4 · 285379 B · bridge / rig
 
-bridge0.webp · 20374 B · bridge / rig
+bridge0.webp · 20150 B · bridge / rig
 
-bridge1.webp · 20892 B · bridge / rig
+bridge1.webp · 20966 B · bridge / rig
 
-bridge2.webp · 20374 B · bridge / rig
+bridge2.webp · 20150 B · bridge / rig
 
-single.mp4 · 240543 B · single / rig
+single.mp4 · 254348 B · single / rig
 
-single0.webp · 15092 B · single / rig
+single0.webp · 15104 B · single / rig
 
-single1.webp · 17162 B · single / rig
+single1.webp · 17178 B · single / rig
 
-single2.webp · 15092 B · single / rig
+single2.webp · 15104 B · single / rig
 
-abduct.mp4 · 116725 B · abduct / rig
+abduct.mp4 · 153307 B · abduct / rig
 
-abduct0.webp · 13790 B · abduct / rig
+abduct0.webp · 13752 B · abduct / rig
 
-abduct1.webp · 13430 B · abduct / rig
+abduct1.webp · 13416 B · abduct / rig
 
-abduct2.webp · 13790 B · abduct / rig
+abduct2.webp · 13752 B · abduct / rig
 
-kick.mp4 · 131735 B · kick / rig
+kick.mp4 · 167149 B · kick / rig
 
-kick0.webp · 17016 B · kick / rig
+kick0.webp · 16994 B · kick / rig
 
-kick1.webp · 18844 B · kick / rig
+kick1.webp · 18866 B · kick / rig
 
-kick2.webp · 17016 B · kick / rig
+kick2.webp · 16994 B · kick / rig
 
-walk.mp4 · 226741 B · walk / rig
+walk.mp4 · 239230 B · walk / rig
 
-walk0.webp · 15550 B · walk / rig
+walk0.webp · 15572 B · walk / rig
 
-walk1.webp · 15468 B · walk / rig
+walk1.webp · 15450 B · walk / rig
 
-walk2.webp · 15550 B · walk / rig
+walk2.webp · 15572 B · walk / rig
 
-back-squat.mp4 · 264723 B · back-squat / rig
+back-squat.mp4 · 279964 B · back-squat / rig
 
-back-squat0.webp · 17564 B · back-squat / rig
+back-squat0.webp · 17448 B · back-squat / rig
 
-back-squat1.webp · 16428 B · back-squat / rig
+back-squat1.webp · 16390 B · back-squat / rig
 
-back-squat2.webp · 17564 B · back-squat / rig
+back-squat2.webp · 17448 B · back-squat / rig
 
-goblet.mp4 · 272626 B · goblet / rig
+goblet.mp4 · 285487 B · goblet / rig
 
-goblet0.webp · 15564 B · goblet / rig
+goblet0.webp · 15500 B · goblet / rig
 
-goblet1.webp · 13278 B · goblet / rig
+goblet1.webp · 13264 B · goblet / rig
 
-goblet2.webp · 15564 B · goblet / rig
+goblet2.webp · 15500 B · goblet / rig
 
-lunge.mp4 · 244732 B · lunge / rig
+lunge.mp4 · 262231 B · lunge / rig
 
-lunge0.webp · 14846 B · lunge / rig
+lunge0.webp · 15024 B · lunge / rig
 
-lunge1.webp · 14382 B · lunge / rig
+lunge1.webp · 14442 B · lunge / rig
 
-lunge2.webp · 14846 B · lunge / rig
+lunge2.webp · 15024 B · lunge / rig
 
-leg-press.mp4 · 137123 B · leg-press / rig
+leg-press.mp4 · 183740 B · leg-press / rig
 
-leg-press0.webp · 16872 B · leg-press / rig
+leg-press0.webp · 16754 B · leg-press / rig
 
-leg-press1.webp · 17778 B · leg-press / rig
+leg-press1.webp · 17740 B · leg-press / rig
 
-leg-press2.webp · 16872 B · leg-press / rig
+leg-press2.webp · 16754 B · leg-press / rig
 
-quad.mp4 · 152054 B · quad / rig
+quad.mp4 · 212666 B · quad / rig
 
-quad0.webp · 17288 B · quad / rig
+quad0.webp · 17330 B · quad / rig
 
-quad1.webp · 16380 B · quad / rig
+quad1.webp · 16392 B · quad / rig
 
-quad2.webp · 17288 B · quad / rig
+quad2.webp · 17330 B · quad / rig
 
-ham.mp4 · 119895 B · ham / rig
+ham.mp4 · 161543 B · ham / rig
 
 ham0.webp · 14386 B · ham / rig
 
-ham1.webp · 13258 B · ham / rig
+ham1.webp · 13274 B · ham / rig
 
 ham2.webp · 14386 B · ham / rig
 
-rdl.mp4 · 247712 B · rdl / rig
+rdl.mp4 · 263483 B · rdl / rig
 
-rdl0.webp · 17802 B · rdl / rig
+rdl0.webp · 17732 B · rdl / rig
 
-rdl1.webp · 15552 B · rdl / rig
+rdl1.webp · 15652 B · rdl / rig
 
-rdl2.webp · 17802 B · rdl / rig
+rdl2.webp · 17732 B · rdl / rig
 
-calf.mp4 · 139068 B · calf / rig
+calf.mp4 · 192860 B · calf / rig
 
-calf0.webp · 18644 B · calf / rig
+calf0.webp · 18648 B · calf / rig
 
-calf1.webp · 18904 B · calf / rig
+calf1.webp · 18896 B · calf / rig
 
-calf2.webp · 18644 B · calf / rig
+calf2.webp · 18648 B · calf / rig
 
-stand.mp4 · 165764 B · stand / rig
+stand.mp4 · 187017 B · stand / rig
 
-stand0.webp · 14976 B · stand / rig
+stand0.webp · 14868 B · stand / rig
 
-stand1.webp · 15126 B · stand / rig
+stand1.webp · 15130 B · stand / rig
 
-stand2.webp · 14976 B · stand / rig
+stand2.webp · 14868 B · stand / rig
 
-lateral.mp4 · 145047 B · lateral / rig
+lateral.mp4 · 172122 B · lateral / rig
 
-lateral0.webp · 17524 B · lateral / rig
+lateral0.webp · 17568 B · lateral / rig
 
-lateral1.webp · 17908 B · lateral / rig
+lateral1.webp · 17978 B · lateral / rig
 
-lateral2.webp · 17524 B · lateral / rig
+lateral2.webp · 17568 B · lateral / rig
 
-reverse-fly.mp4 · 146451 B · reverse-fly / rig
+reverse-fly.mp4 · 180442 B · reverse-fly / rig
 
-reverse-fly0.webp · 17428 B · reverse-fly / rig
+reverse-fly0.webp · 17364 B · reverse-fly / rig
 
-reverse-fly1.webp · 20280 B · reverse-fly / rig
+reverse-fly1.webp · 20096 B · reverse-fly / rig
 
-reverse-fly2.webp · 17428 B · reverse-fly / rig
+reverse-fly2.webp · 17364 B · reverse-fly / rig
 
-face.mp4 · 118283 B · face / rig
+face.mp4 · 143737 B · face / rig
 
-face0.webp · 17072 B · face / rig
+face0.webp · 17002 B · face / rig
 
-face1.webp · 17476 B · face / rig
+face1.webp · 17586 B · face / rig
 
-face2.webp · 17072 B · face / rig
+face2.webp · 17002 B · face / rig
 
-band-pull.mp4 · 101316 B · band-pull / rig
+band-pull.mp4 · 134145 B · band-pull / rig
 
-band-pull0.webp · 14520 B · band-pull / rig
+band-pull0.webp · 14444 B · band-pull / rig
 
-band-pull1.webp · 16274 B · band-pull / rig
+band-pull1.webp · 16266 B · band-pull / rig
 
-band-pull2.webp · 14520 B · band-pull / rig
+band-pull2.webp · 14444 B · band-pull / rig
 
-bar-curl.mp4 · 165704 B · bar-curl / rig
+bar-curl.mp4 · 188254 B · bar-curl / rig
 
-bar-curl0.webp · 19310 B · bar-curl / rig
+bar-curl0.webp · 19276 B · bar-curl / rig
 
-bar-curl1.webp · 18132 B · bar-curl / rig
+bar-curl1.webp · 18104 B · bar-curl / rig
 
-bar-curl2.webp · 19310 B · bar-curl / rig
+bar-curl2.webp · 19276 B · bar-curl / rig
 
-hammer.mp4 · 185235 B · hammer / rig
+hammer.mp4 · 206491 B · hammer / rig
 
-hammer0.webp · 17038 B · hammer / rig
+hammer0.webp · 16952 B · hammer / rig
 
-hammer1.webp · 16806 B · hammer / rig
+hammer1.webp · 16878 B · hammer / rig
 
-hammer2.webp · 17038 B · hammer / rig
+hammer2.webp · 16952 B · hammer / rig
 
-pressdown.mp4 · 127084 B · pressdown / rig
+pressdown.mp4 · 143916 B · pressdown / rig
 
-pressdown0.webp · 16332 B · pressdown / rig
+pressdown0.webp · 16288 B · pressdown / rig
 
-pressdown1.webp · 16934 B · pressdown / rig
+pressdown1.webp · 16886 B · pressdown / rig
 
-pressdown2.webp · 16332 B · pressdown / rig
+pressdown2.webp · 16288 B · pressdown / rig
 
-extension.mp4 · 103056 B · extension / rig
+extension.mp4 · 116053 B · extension / rig
 
-extension0.webp · 13072 B · extension / rig
+extension0.webp · 13106 B · extension / rig
 
-extension1.webp · 12360 B · extension / rig
+extension1.webp · 12426 B · extension / rig
 
-extension2.webp · 13072 B · extension / rig
+extension2.webp · 13106 B · extension / rig
 
-close.mp4 · 222423 B · close / rig
+close.mp4 · 235487 B · close / rig
 
-close0.webp · 16732 B · close / rig
+close0.webp · 16928 B · close / rig
 
-close1.webp · 15600 B · close / rig
+close1.webp · 15596 B · close / rig
 
-close2.webp · 16732 B · close / rig
+close2.webp · 16928 B · close / rig
 
-crunch.mp4 · 235567 B · crunch / rig
+crunch.mp4 · 249322 B · crunch / rig
 
 crunch0.webp · 16338 B · crunch / rig
 
 crunch1.webp · 17850 B · crunch / rig
 
-crunch2.webp · 16358 B · crunch / rig
+crunch2.webp · 16338 B · crunch / rig
 
-rope.mp4 · 172203 B · rope / rig
+rope.mp4 · 182181 B · rope / rig
 
-rope0.webp · 17076 B · rope / rig
+rope0.webp · 17074 B · rope / rig
 
-rope1.webp · 16538 B · rope / rig
+rope1.webp · 16516 B · rope / rig
 
-rope2.webp · 17076 B · rope / rig
+rope2.webp · 17074 B · rope / rig
 
-reverse.mp4 · 218307 B · reverse / rig
+reverse.mp4 · 233928 B · reverse / rig
 
-reverse0.webp · 15644 B · reverse / rig
+reverse0.webp · 15716 B · reverse / rig
 
-reverse1.webp · 15682 B · reverse / rig
+reverse1.webp · 15676 B · reverse / rig
 
-reverse2.webp · 15644 B · reverse / rig
+reverse2.webp · 15716 B · reverse / rig
 
-side.mp4 · 203348 B · side / rig
+side.mp4 · 306516 B · side / rig
 
-side0.webp · 22808 B · side / rig
+side0.webp · 22840 B · side / rig
 
-side1.webp · 22768 B · side / rig
+side1.webp · 22772 B · side / rig
 
-side2.webp · 22808 B · side / rig
+side2.webp · 22840 B · side / rig
 
-bird.mp4 · 153771 B · bird / rig
+bird.mp4 · 176409 B · bird / rig
 
 bird0.webp · 13902 B · bird / rig
 
-bird1.webp · 15392 B · bird / rig
+bird1.webp · 15366 B · bird / rig
 
 bird2.webp · 13902 B · bird / rig
 
-dead.mp4 · 177808 B · dead / rig
+dead.mp4 · 187264 B · dead / rig
 
-dead0.webp · 15592 B · dead / rig
+dead0.webp · 14990 B · dead / rig
 
-dead1.webp · 16710 B · dead / rig
+dead1.webp · 16222 B · dead / rig
 
-dead2.webp · 15592 B · dead / rig
+dead2.webp · 14990 B · dead / rig
 
-assist-dip.mp4 · 183331 B · assist-dip / rig
+assist-dip.mp4 · 192290 B · assist-dip / rig
 
-assist-dip0.webp · 15912 B · assist-dip / rig
+assist-dip0.webp · 15898 B · assist-dip / rig
 
-assist-dip1.webp · 16398 B · assist-dip / rig
+assist-dip1.webp · 16334 B · assist-dip / rig
 
-assist-dip2.webp · 15912 B · assist-dip / rig
+assist-dip2.webp · 15898 B · assist-dip / rig
 
-assist-pull.mp4 · 173036 B · assist-pull / rig
+assist-pull.mp4 · 191331 B · assist-pull / rig
 
-assist-pull0.webp · 17300 B · assist-pull / rig
+assist-pull0.webp · 17376 B · assist-pull / rig
 
-assist-pull1.webp · 15630 B · assist-pull / rig
+assist-pull1.webp · 15614 B · assist-pull / rig
 
-assist-pull2.webp · 17300 B · assist-pull / rig
+assist-pull2.webp · 17376 B · assist-pull / rig
 
-seated-ohp.mp4 · 168577 B · seated-ohp / rig
+seated-ohp.mp4 · 198000 B · seated-ohp / rig
 
-seated-ohp0.webp · 19130 B · seated-ohp / rig
+seated-ohp0.webp · 19188 B · seated-ohp / rig
 
-seated-ohp1.webp · 20500 B · seated-ohp / rig
+seated-ohp1.webp · 20512 B · seated-ohp / rig
 
-seated-ohp2.webp · 19130 B · seated-ohp / rig
+seated-ohp2.webp · 19188 B · seated-ohp / rig
 
-prone-curl.mp4 · 159790 B · prone-curl / rig
+prone-curl.mp4 · 181667 B · prone-curl / rig
 
-prone-curl0.webp · 18584 B · prone-curl / rig
+prone-curl0.webp · 18582 B · prone-curl / rig
 
-prone-curl1.webp · 20030 B · prone-curl / rig
+prone-curl1.webp · 20040 B · prone-curl / rig
 
-prone-curl2.webp · 18584 B · prone-curl / rig
+prone-curl2.webp · 18582 B · prone-curl / rig
